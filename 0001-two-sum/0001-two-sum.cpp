@@ -1,19 +1,19 @@
 class Solution {
 public:
-    vector<int> twoSum(vector<int>& nums, int target) {
+    vector<int> twoSum(vector<int>& as, int target) {
         unordered_map<int,int> mp;
 
-        for(int i = 0 ; i < nums.size() ; i++){
+        for(int i = 0 ; i < as.size() ; i++){
 
-            int num = target - nums[i];
+            int a = target - as[i];
 
-            if(mp.find(num) != mp.end()){
-                return {mp[num],i};
+            if(mp.find(a) != mp.end()){
+                return {mp[a],i};// returning the index of the aber and the current index
             }
 
             else{
 
-                mp[nums[i]] = i;
+                mp[as[i]] = i;
             }
         }
 
