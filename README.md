@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -34,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -42,5 +44,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 <!---LeetCode Topics End-->
