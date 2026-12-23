@@ -2,28 +2,17 @@ class Solution {
 public:
     string largestOddNumber(string num) {
         
-        string s;
-
         int n = num.size();
-        int idx = -1;
 
         for(int i = n-1 ; i >= 0 ; i--){
 
-            int val = num[i] - '0';
-
-            if(val % 2) {
-                idx = i;
-                break;
+            if((num[i] - '0') % 2){
+                return num;
             }
+            num.pop_back();
         }
 
-        if( idx == -1) return "";
-
-        for(int i = 0 ; i <= idx; i++){
-            s.push_back(num[i]);
-        }
-
-        return s;
+        return num;
     }
 };
 
