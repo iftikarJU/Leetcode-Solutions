@@ -2,14 +2,9 @@ class Solution {
   public:
     int factorial(int n) {
         // code here
-        int ans = 1;
+        if(n == 1 || n== 0) return 1;
         
-        while(n){
-            ans *= n;
-            n--;
-        }
-        
-        return ans;
+        return n * factorial(n-1);
     }
 };
 
