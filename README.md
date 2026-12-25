@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
@@ -16,17 +17,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0268-missing-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0189-rotate-array](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0507-perfect-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -40,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Prefix Sum
@@ -69,4 +74,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0283-move-zeroes/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
