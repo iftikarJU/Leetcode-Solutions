@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
@@ -76,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Heap (Priority Queue)
@@ -162,4 +164,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0493-reverse-pairs](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0493-reverse-pairs/) | Hard |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/iftikarJU/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
