@@ -4,11 +4,11 @@ public:
         unordered_set<int> st;
         int ans = 0;
 
-        for(auto x : nums){
+        for(const auto &x : nums){
             st.insert(x);
         }
 
-        for(auto x : st){
+        for(const auto &x : st){
 
             if(st.count(x-1)){
                 continue;
@@ -29,7 +29,3 @@ public:
         return ans;
     }
 };
-
-// Synced seamlessly with LeetHub Pro
-// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
